@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Jarvis Global Technology — Class 1 Online Course &amp; 50-Question Assessment</title>
+  <style>
+    :root {
+      --bg-dark: #060b16;
+      --bg-card: #0e172a;
+      --bg-card-soft: #13203b;
+      --border: #243656;
+      --cyan: #22d3ee;
+      --cyan-dim: rgba(34, 211, 238, 0.14);
+      --green: #22c55e;
+      --green-dim: rgba(34, 197, 94, 0.14);
+      --amber: #f59e0b;
+      --amber-dim: rgba(245, 158, 11, 0.14);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", "PingFang SC", sans-serif;
+      background: radial-gradient(circle at top right, rgba(34, 211, 238, 0.12), transparent 36%),
+                  radial-gradient(circle at bottom left, rgba(34, 197, 94, 0.09), transparent 40%),
+                  var(--bg-dark);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 64px;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Top Instructor & Contact Bar */
+    .top-instructor-bar {
+      background: #040811;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(10px);
+    }
+
+    .top-instructor-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      font-size: 0.9rem;
+    }
+
+    .top-instructor-identity strong {
+      color: #ffffff;
+      font-size: 1rem;
+    }
+
+    .top-role-badge {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--cyan-dim);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      color: var(--cyan);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .top-right-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .top-contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .top-contact-info span {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .lang-switcher {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px 10px;
+    }
+
+    .lang-switcher label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--cyan);
+      white-space: nowrap;
+    }
+
+    .lang-switcher select {
+      background: #070d1a;
+      color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 4px 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-switcher select:focus {
+      outline: none;
+      border-color: var(--cyan);
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 20px 0;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: linear-gradient(135deg, rgba(14, 23, 42, 0.96), rgba(19, 32, 59, 0.92));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .pill-cyan {
+      background: var(--cyan-dim);
+      color: var(--cyan);
+      border-color: rgba(34, 211, 238, 0.35);
+    }
+
+    .pill-green {
+      background: var(--green-dim);
+      color: #4ade80;
+      border-color: rgba(34, 197, 94, 0.35);
+    }
+
+    .pill-amber {
+      background: var(--amber-dim);
+      color: #fbbf24;
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    h1 {
+      font-size: clamp(1.5rem, 3vw, 2.15rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+      letter-spacing: -0.015em;
+    }
+
+    .hero-desc {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, opacity 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--cyan);
+      color: #04101c;
+    }
+
+    .btn-success {
+      background: var(--green);
+      color: #04170c;
+    }
+
+    .btn-secondary {
+      background: var(--bg-card-soft);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-amber {
+      background: var(--amber);
+      color: #1c1002;
+    }
+
+    /* Progression & Class Pathway Grid */
+    .pathway-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .panel h2 {
+      font-size: 1.12rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .panel p {
+      color: #cbd5e1;
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+    }
+
+    .status-banner {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-card-soft);
+      font-size: 0.9rem;
+    }
+
+    .status-banner.ready {
+      border-color: rgba(34, 197, 94, 0.5);
+      background: rgba(34, 197, 94, 0.12);
+      color: #dcfce7;
+    }
+
+    .status-banner.locked {
+      border-color: rgba(245, 158, 11, 0.45);
+      background: rgba(245, 158, 11, 0.1);
+      color: #fef3c7;
+    }
+
+    /* Student Info Bar */
+    .student-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-bottom: 5px;
+    }
+
+    .field-group input {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: #070d1a;
+      color: #ffffff;
+      font-size: 0.92rem;
+    }
+
+    .field-group input:focus {
+      outline: none;
+      border-color: var(--cyan);
+    }
+
+    /* Progress Tracker */
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 11px;
+      background: #070d1a;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--cyan), var(--green));
+      transition: width 0.25s ease;
+    }
+
+    /* Questionnaire List */
+    .questionnaire-section {
+      margin-top: 22px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .question-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    .question-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .q-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--cyan);
+    }
+
+    .q-topic {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-card-soft);
+      color: #cbd5e1;
+      border: 1px solid var(--border);
+    }
+
+    .q-prompt {
+      color: #f8fafc;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .answer-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #4ade80;
+      margin-bottom: 6px;
+    }
+
+    textarea.answer-input {
+      width: 100%;
+      min-height: 68px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #070d1a;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      resize: vertical;
+    }
+
+    textarea.answer-input:focus {
+      outline: none;
+      border-color: var(--cyan);
+    }
+
+    .no-paste-notice {
+      margin-top: 6px;
+      font-size: 0.78rem;
+      color: #fbbf24;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .paste-alert-flash {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #f87171;
+      background: rgba(248, 113, 113, 0.12);
+      border-left: 3px solid #f87171;
+      padding: 5px 10px;
+      border-radius: 6px;
+      display: none;
+    }
+
+    .paste-alert-flash.visible {
+      display: block;
+    }
+
+    .q-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hint-text {
+      color: #fbbf24;
+      font-size: 0.82rem;
+      margin-top: 6px;
+      display: none;
+      background: rgba(245, 158, 11, 0.08);
+      border-left: 3px solid var(--amber);
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .hint-text.visible {
+      display: block;
+    }
+
+    /* Submission & Certificate Unlock Panel */
+    .submission-box {
+      margin-top: 26px;
+      background: linear-gradient(145deg, #0c1930, #112442);
+      border: 2px solid var(--amber);
+      border-radius: 18px;
+      padding: 26px;
+    }
+
+    .submission-box.completed {
+      border-color: var(--green);
+      box-shadow: 0 0 32px rgba(34, 197, 94, 0.16);
+    }
+
+    .sub-tag {
+      display: inline-block;
+      background: var(--amber-dim);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .submission-box.completed .sub-tag {
+      background: var(--green-dim);
+      color: #4ade80;
+      border-color: rgba(34, 197, 94, 0.45);
+    }
+
+    .instructor-card {
+      margin: 16px 0;
+      background: rgba(6, 11, 22, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .instructor-card h3 {
+      font-size: 1.05rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px 16px;
+      margin-top: 10px;
+      font-size: 0.92rem;
+    }
+
+    .contact-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--cyan);
+      margin-bottom: 2px;
+      text-transform: uppercase;
+    }
+
+    .steps-list {
+      margin: 14px 0 18px 20px;
+      color: #e2e8f0;
+      font-size: 0.94rem;
+    }
+
+    .steps-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Class 2 Programming Language Module */
+    .class2-box {
+      margin-top: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .syllabus-list {
+      margin-top: 12px;
+      padding-left: 20px;
+      color: #cbd5e1;
+      font-size: 0.92rem;
+    }
+
+    .syllabus-list li {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Mandatory Top Instructor, Contact & Language Selector Header -->
+  <header class="top-instructor-bar">
+    <div class="top-instructor-inner">
+      <div class="top-instructor-identity">
+        <strong>Gesner Deslandes</strong>
+        <span class="top-role-badge" id="t-role-badge">Software Developper</span>
+      </div>
+
+      <div class="top-right-group">
+        <div class="top-contact-info">
+          <div><span id="t-contact-label">Contact info</span>: <span>(509)-47385663 (WhatsApp)</span></div>
+          <div><span id="t-email-label">Email</span>: <a href="mailto:deslandes78@gmail.com">deslandes78@gmail.com</a></div>
+          <div><a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer" id="t-platform-link">Jarvis Global Technology Website</a></div>
+        </div>
+
+        <div class="lang-switcher">
+          <label for="language-select" id="t-lang-label">Language:</label>
+          <select id="language-select" aria-label="Select Course Language">
+            <option value="en">English</option>
+            <option value="fr">Français (French)</option>
+            <option value="pt">Português (Portuguese)</option>
+            <option value="es">Español (Spanish)</option>
+            <option value="zh">中文 (Chinese)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Overview -->
+    <section class="hero-card">
+      <div class="pill-row">
+        <span class="pill pill-cyan" id="t-pill-class1">Class 1: Jarvis Global Technology Course</span>
+        <span class="pill pill-amber" id="t-pill-cert">$20 First Certificate — Unlocked by Instructor Verification</span>
+        <span class="pill pill-green" id="t-pill-class2">Auto-Admission to Class 2: Programming Language</span>
+      </div>
+      <h1 id="t-hero-title">Jarvis Global Technology — Interactive 50-Question Course</h1>
+      <p class="hero-desc" id="t-hero-desc">
+        Welcome to the first coding and platform-mastery class for <strong>Jarvis Global Technology</strong>.
+        To answer all <strong>50 questions</strong> accurately, open and use the live website in your daily activities:
+        <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">
+          https://deslandes1.github.io/jarvis_global_technology_website/
+        </a>.
+        After finishing all <strong>50 questions</strong>, tap the <strong>Download Questionnaire Sheet</strong> button to download your answered file and send it as an email attachment to <strong>Gesner Deslandes (Software Developper)</strong> at <a href="mailto:deslandes78@gmail.com">deslandes78@gmail.com</a> (or contact via WhatsApp at <strong>(509)-47385663</strong>) to unlock your <strong>$20 First Certificate</strong> and automatic admission to <strong>Class 2 ("Programming Language")</strong>.
+      </p>
+      <div class="action-row">
+        <a class="btn btn-primary" href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer" id="t-btn-open-site">
+          Open Jarvis Global Technology Website
+        </a>
+        <a class="btn btn-secondary" href="#questionnaire" id="t-btn-jump-q">Jump to 50-Question Questionnaire</a>
+        <a class="btn btn-secondary" href="#unlock-certificate-panel" id="t-btn-jump-unlock">Download &amp; Unlock Certificate</a>
+      </div>
+    </section>
+
+    <!-- Progression & Certificate Unlock Pathway -->
+    <section class="pathway-grid">
+      <div class="panel">
+        <h2 id="t-step1-title">Step 1: Answer All 50 Questions via Daily Website Use</h2>
+        <p id="t-step1-p1">
+          Use <strong>Jarvis Global Technology</strong> every day—exploring its hands-free multilingual studio, open agentic AI assistant, and tailored software services—before writing each answer.
+        </p>
+        <p id="t-step1-p2">
+          Write at least 1–2 lines for every question from <strong>Question 1</strong> to <strong>Question 50</strong>. Your progress saves automatically in your browser.
+        </p>
+        <div id="course-status-banner" class="status-banner locked"></div>
+      </div>
+
+      <div class="panel">
+        <h2 id="t-step2-title">Step 2: Download Answered Sheet &amp; Contact Instructor</h2>
+        <p id="t-step2-p1">
+          Once you finish answering all <strong>50 questions</strong>, tap the <strong>Download Questionnaire Sheet</strong> button to save your completed answers file.
+        </p>
+        <p id="t-step2-p2">
+          To unlock your <strong>$20 First Certificate</strong> and automatic admission to <strong>Class 2 ("Programming Language")</strong>, send your downloaded questionnaire sheet as an attached file by email to <strong>deslandes78@gmail.com</strong> or contact <strong>Gesner Deslandes</strong> on WhatsApp at <strong>(509)-47385663</strong>.
+        </p>
+        <div class="action-row">
+          <button type="button" id="btn-download-top" class="btn btn-success">Download Answered Questionnaire (.TXT)</button>
+          <a href="#unlock-certificate-panel" class="btn btn-secondary" id="t-btn-contact-card">Instructor Contact Details</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learner Details -->
+    <section class="panel" style="margin-bottom: 22px;">
+      <h2 id="t-profile-title">Learner Profile (Included on Your Downloaded Questionnaire Sheet)</h2>
+      <div class="student-form">
+        <div class="field-group">
+          <label for="student-name" id="t-label-name">Full Name</label>
+          <input type="text" id="student-name" placeholder="Enter your full name" />
+        </div>
+        <div class="field-group">
+          <label for="student-email" id="t-label-email">Your Email Address</label>
+          <input type="email" id="student-email" placeholder="you@example.com" />
+        </div>
+        <div class="field-group">
+          <label for="student-whatsapp" id="t-label-whatsapp">Your WhatsApp / Phone Number</label>
+          <input type="text" id="student-whatsapp" placeholder="e.g., +509 ..." />
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress Bar -->
+    <section class="panel" style="margin-bottom: 22px;">
+      <div class="progress-header">
+        <span id="answered-counter"></span>
+        <span id="completion-readout"></span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-bar-fill" class="progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- 50-Question Questionnaire -->
+    <section id="questionnaire" class="questionnaire-section">
+      <div class="section-head">
+        <div>
+          <h2 id="t-q-section-title">Class 1 Questionnaire — 50 Practical Questions</h2>
+          <p id="t-q-section-sub" style="color: var(--muted); font-size: 0.9rem;">
+            Format: <strong>Question #</strong> followed by <strong>Answer #:</strong> (answer all 50 questions, then tap the Download button below to send your file by email).
+          </p>
+        </div>
+        <div class="action-row">
+          <button type="button" id="btn-export-answers" class="btn btn-success">Download Answered Questionnaire (.TXT)</button>
+          <button type="button" id="btn-reset-answers" class="btn btn-amber">Clear All Answers</button>
+        </div>
+      </div>
+
+      <div id="questions-container"></div>
+    </section>
+
+    <!-- Download & Instructor Verification Panel to Unlock Certificate -->
+    <section id="unlock-certificate-panel" class="submission-box" aria-live="polite">
+      <div class="sub-tag" id="t-sub-tag">Official Certificate Unlock Procedure — 50 Questions</div>
+      <h2 id="t-sub-heading">Download Your Answered Questionnaire Sheet &amp; Contact Gesner Deslandes</h2>
+      <p id="t-sub-desc" style="color: #e2e8f0; margin-top: 8px;">
+        After finishing your answers to all <strong>50 questions</strong>, tap the download button below to download your questionnaire sheet, then send it as an attached file by email to unlock your <strong>$20 First Certificate</strong> and <strong>Class 2: Programming Language</strong> admission.
+      </p>
+
+      <ol class="steps-list" id="t-sub-steps">
+        <li>Complete all <strong>50 questions</strong> (at least 1–2 lines per answer based on your daily use of <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">Jarvis Global Technology</a>).</li>
+        <li>Tap <strong>Download Answered Questionnaire Sheet (.TXT)</strong> below to save your answered file to your phone or computer.</li>
+        <li>Attach the downloaded file in an email to <strong>deslandes78@gmail.com</strong> (or message on WhatsApp at <strong>(509)-47385663</strong>) so <strong>Gesner Deslandes</strong> can review your answers and unlock your <strong>$20 First Certificate</strong>.</li>
+      </ol>
+
+      <div class="instructor-card">
+        <h3 id="t-inst-card-title">Instructor Verification &amp; Submission Contact</h3>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <strong id="t-ci-name-lbl">Instructor &amp; Role</strong>
+            <span>Gesner Deslandes — Software Developper</span>
+          </div>
+          <div class="contact-item">
+            <strong id="t-ci-wa-lbl">Contact Info (WhatsApp)</strong>
+            <a href="https://wa.me/50947385663" target="_blank" rel="noopener noreferrer">(509)-47385663 (WhatsApp)</a>
+          </div>
+          <div class="contact-item">
+            <strong id="t-ci-email-lbl">Email (Send Attached File Here)</strong>
+            <a href="mailto:deslandes78@gmail.com?subject=Jarvis%20Global%20Technology%20-%2050%20Questions%20Questionnaire%20Sheet">deslandes78@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-row" style="margin-top: 16px;">
+        <button type="button" id="btn-download-bottom" class="btn btn-success">
+          Download Answered Questionnaire Sheet (.TXT)
+        </button>
+        <a id="btn-mailto-instructor" class="btn btn-primary" href="mailto:deslandes78@gmail.com?subject=Jarvis%20Global%20Technology%20-%2050%20Questions%20Questionnaire%20Sheet">
+          Open Email to deslandes78@gmail.com
+        </a>
+        <a id="btn-whatsapp-instructor" class="btn btn-secondary" href="https://wa.me/50947385663" target="_blank" rel="noopener noreferrer">
+          Contact on WhatsApp: (509)-47385663
+        </a>
+      </div>
+    </section>
+
+    <!-- Class 2: Programming Language -->
+    <section id="class2-programming" class="class2-box">
+      <div class="pill-row">
+        <span class="pill pill-green" id="t-c2-pill">Class 2: Programming Language</span>
+        <span class="pill pill-amber" id="t-c2-badge">Unlocked After Certificate Verification</span>
+      </div>
+      <h2 id="t-c2-heading">Class 2: Programming Language — Automatic Admission Track</h2>
+      <p id="t-c2-msg" style="color: #cbd5e1; margin-top: 6px;">
+        Once <strong>Gesner Deslandes</strong> receives your completed 50-question file by email and unlocks your <strong>$20 First Certificate</strong>, you receive automatic admission into <strong>Class 2: Programming Language</strong>.
+      </p>
+      <ul class="syllabus-list" id="class2-syllabus"></ul>
+    </section>
+  </main>
+
+  <script>
+    const UI_TEXT = {
+      en: {
+        htmlLang: "en",
+        pageTitle: "Jarvis Global Technology — Class 1 Online Course & 50-Question Assessment",
+        roleBadge: "Software Developper",
+        contactLabel: "Contact info",
+        emailLabel: "Email",
+        platformLink: "Jarvis Global Technology Website",
+        langLabel: "Language:",
+        pillClass1: "Class 1: Jarvis Global Technology Course",
+        pillCert: "$20 First Certificate — Unlocked by Instructor Verification",
+        pillClass2: "Auto-Admission to Class 2: Programming Language",
+        heroTitle: "Jarvis Global Technology — Interactive 50-Question Course",
+        heroDesc: `Welcome to the first coding and platform-mastery class for <strong>Jarvis Global Technology</strong>. To answer all <strong>50 questions</strong> accurately, open and use the live website in your daily activities: <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">https://deslandes1.github.io/jarvis_global_technology_website/</a>. After finishing all <strong>50 questions</strong>, tap the <strong>Download Questionnaire Sheet</strong> button to download your answered file and send it as an email attachment to <strong>Gesner Deslandes (Software Developper)</strong> at <a href="mailto:deslandes78@gmail.com">deslandes78@gmail.com</a> (or contact via WhatsApp at <strong>(509)-47385663</strong>) to unlock your <strong>$20 First Certificate</strong> and automatic admission to <strong>Class 2 ("Programming Language")</strong>.`,
+        btnOpenSite: "Open Jarvis Global Technology Website",
+        btnJumpQ: "Jump to 50-Question Questionnaire",
+        btnJumpUnlock: "Download & Unlock Certificate",
+        step1Title: "Step 1: Answer All 50 Questions via Daily Website Use",
+        step1P1: `Use <strong>Jarvis Global Technology</strong> every day—exploring its hands-free multilingual studio, open agentic AI assistant, and tailored software services—before writing each answer.`,
+        step1P2: `Write at least 1–2 lines for every question from Question 1 to Question 50. Your progress saves automatically in your browser.`,
+        step2Title: "Step 2: Download Answered Sheet & Contact Instructor",
+        step2P1: `Once you finish answering all <strong>50 questions</strong>, tap the <strong>Download Questionnaire Sheet</strong> button to save your completed answers file.`,
+        step2P2: `To unlock your <strong>$20 First Certificate</strong> and automatic admission to <strong>Class 2 ("Programming Language")</strong>, send your downloaded questionnaire sheet as an attached file by email to <strong>deslandes78@gmail.com</strong> or contact <strong>Gesner Deslandes</strong> on WhatsApp at <strong>(509)-47385663</strong>.`,
+        btnDownloadTop: "Download Answered Questionnaire (.TXT)",
+        btnContactCard: "Instructor Contact Details",
+        profileTitle: "Learner Profile (Included on Your Downloaded Questionnaire Sheet)",
+        labelName: "Full Name",
+        placeholderName: "Enter your full name",
+        labelEmail: "Your Email Address",
+        placeholderEmail: "you@example.com",
+        labelWhatsapp: "Your WhatsApp / Phone Number",
+        placeholderWhatsapp: "e.g., +509 ...",
+        answeredCounter: (a, t) => `Answered: ${a} / ${t} Questions`,
+        completionReadout: (a, t) => a >= t
+          ? `All ${t}/${t} questions answered — Ready to download & email!`
+          : `Remaining: ${t - a} question${t - a === 1 ? "" : "s"} before full download`,
+        qSectionTitle: "Class 1 Questionnaire — 50 Practical Questions",
+        qSectionSub: `Format: <strong>Question #</strong> followed by <strong>Answer #:</strong> (answer all 50 questions, then tap the Download button to send your file by email).`,
+        btnExport: "Download Answered Questionnaire (.TXT)",
+        btnReset: "Clear All Answers",
+        questionPrefix: "Question",
+        answerPrefix: "Answer",
+        answerPlaceholder: (n) => `Write Answer ${n} (at least 1–2 lines based on your daily use of Jarvis Global Technology)...`,
+        linesMeta: (l, c) => `Lines / Length: ${l} line${l === 1 ? "" : "s"} · ${c} chars`,
+        showTip: "Show Study Tip",
+        tipPrefix:tipPrefix: "Tip",
+        noPasteNote: "Typing only — Copy and paste are disabled for every answer box.",
+        pasteBlockedMsg: "Copy and paste are disabled in this answer box. Please type your answer directly.",
+        bulkPasteBlockedMsg: "Pasting large text blocks is not allowed. Please type your answer directly.", "Tip",
+        subTag: "Official Certificate Unlock Procedure — 50 Questions",
+        subHeading: "Download Your Answered Questionnaire Sheet & Contact Gesner Deslandes",
+        subDesc: `After finishing your answers to all <strong>50 questions</strong>, tap the download button below to download your questionnaire sheet, then send it as an attached file by email to unlock your <strong>$20 First Certificate</strong> and <strong>Class 2: Programming Language</strong> admission.`,
+        subSteps: [
+          `Complete all <strong>50 questions</strong> (at least 1–2 lines per answer based on your daily use of <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">Jarvis Global Technology</a>).`,
+          `Tap <strong>Download Answered Questionnaire Sheet (.TXT)</strong> below to save your answered file to your phone or computer.`,
+          `Attach the downloaded file in an email to <strong>deslandes78@gmail.com</strong> (or message on WhatsApp at <strong>(509)-47385663</strong>) so <strong>Gesner Deslandes</strong> can review your answers and unlock your <strong>$20 First Certificate</strong>.`
+        ],
+        instCardTitle: "Instructor Verification & Submission Contact",
+        ciNameLbl: "Instructor & Role",
+        ciWaLbl: "Contact Info (WhatsApp)",
+        ciEmailLbl: "Email (Send Attached File Here)",
+        btnDownloadBottom: "Download Answered Questionnaire Sheet (.TXT)",
+        btnMailto: "Open Email to deslandes78@gmail.com",
+        btnWhatsapp: "Contact on WhatsApp: (509)-47385663",
+        c2Pill: "Class 2: Programming Language",
+        c2Badge: "Unlocked After Certificate Verification",
+        c2Heading: "Class 2: Programming Language — Automatic Admission Track",
+        c2Msg: `Once <strong>Gesner Deslandes</strong> receives your completed 50-question file by email and unlocks your <strong>$20 First Certificate</strong>, you receive automatic admission into <strong>Class 2: Programming Language</strong>.`,
+        c2Syllabus: [
+          `<strong>Module 2.1 — Variables, Data Types & Input/Output:</strong> Translating daily workflow tasks into clean variables, strings, numbers, and booleans.`,
+          `<strong>Module 2.2 — Control Flow & Logic:</strong> Using conditional branches (<code>if / else</code>) and loops to automate repetitive checks.`,
+          `<strong>Module 2.3 — Functions & Modular Design:</strong> Breaking software features into reusable functions with clear inputs and outputs.`,
+          `<strong>Module 2.4 — Web & API Integration Concepts:</strong> Connecting structured programming logic with browser interfaces and AI-assisted tools.`
+        ],
+        statusReady: `Status: <strong>50 / 50 Questions Completed!</strong> Tap <strong>Download Answered Questionnaire (.TXT)</strong> and email the attached file to <strong>deslandes78@gmail.com</strong> (or WhatsApp <strong>(509)-47385663</strong>) to unlock your <strong>$20 First Certificate</strong>.`,
+        statusLocked: (ans, total) => `Status: <strong>${ans} / ${total} Questions Answered</strong> — Finish all ${total} questions, then download your questionnaire sheet and send it by email to <strong>deslandes78@gmail.com</strong> to unlock your <strong>$20 Certificate</strong>.`,
+        incompleteDownloadWarn: (ans, total) => `You have answered ${ans} out of ${total} questions so far. Your current sheet will download now—remember to complete all ${total} questions before sending the attached file to deslandes78@gmail.com to unlock your $20 certificate.`,
+        downloadSuccessMsg: `Your questionnaire sheet has been downloaded! Next step: open your email, attach the downloaded file, and send it to deslandes78@gmail.com (or contact Gesner Deslandes on WhatsApp at (509)-47385663) to unlock your $20 First Certificate.`,
+        confirmReset: "Are you sure you want to clear all 50 answers and reset your progress?"
+      },
+      fr: {
+        htmlLang: "fr",
+        pageTitle: "Jarvis Global Technology — Cours en ligne Classe 1 et questionnaire de 50 questions",
+        roleBadge: "Développeur de logiciels",
+        contactLabel: "Contact",
+        emailLabel: "Courriel",
+        platformLink: "Site web Jarvis Global Technology",
+        langLabel: "Langue :",
+        pillClass1: "Classe 1 : Cours Jarvis Global Technology",
+        pillCert: "Premier certificat de 20 $ — Débloqué après validation du formateur",
+        pillClass2: "Admission auto à la Classe 2 : Langage de programmation",
+        heroTitle: "Jarvis Global Technology — Cours interactif de 50 questions",
+        heroDesc: `Bienvenue dans la première classe de codage et de maîtrise de <strong>Jarvis Global Technology</strong>. Pour répondre avec précision aux <strong>50 questions</strong>, ouvrez et utilisez le site dans vos activités quotidiennes : <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">https://deslandes1.github.io/jarvis_global_technology_website/</a>. Après avoir répondu aux <strong>50 questions</strong>, appuyez sur le bouton <strong>Télécharger la feuille de questionnaire</strong> pour télécharger votre fichier rempli et l'envoyer en pièce jointe par courriel à <strong>Gesner Deslandes (Software Developper)</strong> à l'adresse <a href="mailto:deslandes78@gmail.com">deslandes78@gmail.com</a> (ou via WhatsApp au <strong>(509)-47385663</strong>) afin de débloquer votre <strong>premier certificat de 20 $</strong> et votre admission automatique en <strong>Classe 2 (« Langage de programmation »)</strong>.`,
+        btnOpenSite: "Ouvrir le site Jarvis Global Technology",
+        btnJumpQ: "Aller au questionnaire de 50 questions",
+        btnJumpUnlock: "Télécharger et débloquer le certificat",
+        step1Title: "Étape 1 : Répondre aux 50 questions grâce à l'usage quotidien du site",
+        step1P1: `Utilisez <strong>Jarvis Global Technology</strong> chaque jour — studio multilingue mains libres, assistant IA agentique ouvert et services logiciels sur mesure — avant de rédiger chaque réponse.`,
+        step1P2: `Rédigez au moins 1 à 2 lignes pour chaque question, de la Question 1 à la Question 50. Votre progression est enregistrée automatiquement dans votre navigateur.`,
+        step2Title: "Étape 2 : Télécharger la feuille remplie et contacter le formateur",
+        step2P1: `Une fois les <strong>50 questions</strong> terminées, appuyez sur le bouton <strong>Télécharger la feuille de questionnaire</strong> pour enregistrer votre fichier de réponses.`,
+        step2P2: `Pour débloquer votre <strong>premier certificat de 20 $</strong> et votre admission automatique en <strong>Classe 2 (« Langage de programmation »)</strong>, envoyez votre feuille téléchargée en pièce jointe par courriel à <strong>deslandes78@gmail.com</strong> ou contactez <strong>Gesner Deslandes</strong> sur WhatsApp au <strong>(509)-47385663</strong>.`,
+        btnDownloadTop: "Télécharger le questionnaire rempli (.TXT)",
+        btnContactCard: "Coordonnées du formateur",
+        profileTitle: "Profil de l'apprenant (inclus sur votre feuille de questionnaire téléchargée)",
+        labelName: "Nom complet",
+        placeholderName: "Entrez votre nom complet",
+        labelEmail: "Votre adresse courriel",
+        placeholderEmail: "vous@exemple.com",
+        labelWhatsapp: "Votre numéro WhatsApp / téléphone",
+        placeholderWhatsapp: "Ex. : +509 ...",
+        answeredCounter: (a, t) => `Répondu : ${a} / ${t} questions`,
+        completionReadout: (a, t) => a >= t
+          ? `Toutes les ${t}/${t} questions sont répondues — Prêt à télécharger et envoyer !`
+          : `Restant : ${t - a} question${t - a === 1 ? "" : "s"} avant le téléchargement complet`,
+        qSectionTitle: "Questionnaire Classe 1 — 50 questions pratiques",
+        qSectionSub: `Format : <strong>Question #</strong> suivie de <strong>Réponse #:</strong> (répondez aux 50 questions, puis appuyez sur Télécharger pour envoyer votre fichier par courriel).`,
+        btnExport: "Télécharger le questionnaire rempli (.TXT)",
+        btnReset: "Effacer toutes les réponses",
+        questionPrefix: "Question",
+        answerPrefix: "Réponse",
+        answerPlaceholder: (n) => `Rédigez la Réponse ${n} (au moins 1–2 lignes selon votre usage quotidien de Jarvis Global Technology)...`,
+        linesMeta: (l, c) => `Lignes / Longueur : ${l} ligne${l === 1 ? "" : "s"} · ${c} caractères`,
+        showTip: "Afficher l'astuce",
+        tipPrefix:tipPrefix: "Astuce",
+        noPasteNote: "Saisie manuelle uniquement — Le copier-coller est désactivé dans chaque zone de réponse.",
+        pasteBlockedMsg: "Le copier-coller est désactivé dans cette zone de réponse. Veuillez saisir votre réponse directement.",
+        bulkPasteBlockedMsg: "Le collage de blocs de texte est interdit. Veuillez saisir votre réponse directement.", "Astuce",
+        subTag: "Procédure officielle de déblocage du certificat — 50 questions",
+        subHeading: "Téléchargez votre feuille de questionnaire remplie et contactez Gesner Deslandes",
+        subDesc: `Après avoir répondu aux <strong>50 questions</strong>, appuyez sur le bouton de téléchargement ci-dessous pour enregistrer votre feuille de questionnaire, puis envoyez-la en pièce jointe par courriel afin de débloquer votre <strong>premier certificat de 20 $</strong> et votre admission en <strong>Classe 2 : Langage de programmation</strong>.`,
+        subSteps: [
+          `Répondez aux <strong>50 questions</strong> (au moins 1 à 2 lignes par réponse selon votre usage quotidien de <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">Jarvis Global Technology</a>).`,
+          `Appuyez sur <strong>Télécharger la feuille de questionnaire remplie (.TXT)</strong> ci-dessous pour enregistrer le fichier sur votre téléphone ou ordinateur.`,
+          `Joignez le fichier téléchargé dans un courriel à <strong>deslandes78@gmail.com</strong> (ou écrivez sur WhatsApp au <strong>(509)-47385663</strong>) afin que <strong>Gesner Deslandes</strong> vérifie vos réponses et débloque votre <strong>premier certificat de 20 $</strong>.`
+        ],
+        instCardTitle: "Contact du formateur pour vérification et envoi",
+        ciNameLbl: "Formateur et fonction",
+        ciWaLbl: "Contact (WhatsApp)",
+        ciEmailLbl: "Courriel (Envoyer le fichier joint ici)",
+        btnDownloadBottom: "Télécharger la feuille de questionnaire remplie (.TXT)",
+        btnMailto: "Ouvrir le courriel vers deslandes78@gmail.com",
+        btnWhatsapp: "Contacter sur WhatsApp : (509)-47385663",
+        c2Pill: "Classe 2 : Langage de programmation",
+        c2Badge: "Débloqué après vérification du certificat",
+        c2Heading: "Classe 2 : Langage de programmation — Parcours d'admission automatique",
+        c2Msg: `Dès que <strong>Gesner Deslandes</strong> reçoit votre fichier de 50 questions rempli par courriel et débloque votre <strong>premier certificat de 20 $</strong>, vous êtes automatiquement admis en <strong>Classe 2 : Langage de programmation</strong>.`,
+        c2Syllabus: [
+          `<strong>Module 2.1 — Variables, types de données et entrées/sorties :</strong> Traduire les tâches quotidiennes en variables, chaînes, nombres et booléens.`,
+          `<strong>Module 2.2 — Contrôle de flux et logique :</strong> Utiliser les conditions (<code>if / else</code>) et les boucles pour automatiser les vérifications.`,
+          `<strong>Module 2.3 — Fonctions et conception modulaire :</strong> Découper les fonctionnalités logicielles en fonctions réutilisables.`,
+          `<strong>Module 2.4 — Concepts web et intégration d'API :</strong> Relier la logique de programmation aux interfaces web et outils d'IA.`
+        ],
+        statusReady: `Statut : <strong>50 / 50 questions complétées !</strong> Appuyez sur <strong>Télécharger le questionnaire rempli (.TXT)</strong> et envoyez le fichier en pièce jointe à <strong>deslandes78@gmail.com</strong> (ou WhatsApp <strong>(509)-47385663</strong>) pour débloquer votre <strong>certificat de 20 $</strong>.`,
+        statusLocked: (ans, total) => `Statut : <strong>${ans} / ${total} questions répondues</strong> — Terminez les ${total} questions, puis téléchargez votre feuille et envoyez-la par courriel à <strong>deslandes78@gmail.com</strong> pour débloquer votre <strong>certificat de 20 $</strong>.`,
+        incompleteDownloadWarn: (ans, total) => `Vous avez répondu à ${ans} question(s) sur ${total}. Votre fichier actuel va être téléchargé — n'oubliez pas de répondre aux ${total} questions avant de l'envoyer en pièce jointe à deslandes78@gmail.com pour débloquer votre certificat de 20 $.`,
+        downloadSuccessMsg: `Votre feuille de questionnaire a été téléchargée ! Étape suivante : ouvrez votre messagerie, joignez le fichier téléchargé et envoyez-le à deslandes78@gmail.com (ou contactez Gesner Deslandes sur WhatsApp au (509)-47385663) pour débloquer votre premier certificat de 20 $.`,
+        confirmReset: "Voulez-vous vraiment effacer les 50 réponses et réinitialiser votre progression ?"
+      },
+      pt: {
+        htmlLang: "pt",
+        pageTitle: "Jarvis Global Technology — Curso Online Aula 1 e Questionário de 50 Perguntas",
+        roleBadge: "Software Developper",
+        contactLabel: "Contato",
+        emailLabel: "E-mail",
+        platformLink: "Site Jarvis Global Technology",
+        langLabel: "Idioma:",
+        pillClass1: "Aula 1: Curso Jarvis Global Technology",
+        pillCert: "Primeiro Certificado de $20 — Desbloqueado após Verificação do Instrutor",
+        pillClass2: "Admissão Auto na Aula 2: Linguagem de Programação",
+        heroTitle: "Jarvis Global Technology — Curso Interativo de 50 Perguntas",
+        heroDesc: `Bem-vindo à primeira aula de programação e domínio da plataforma <strong>Jarvis Global Technology</strong>. Para responder às <strong>50 perguntas</strong> com precisão, abra e use o site nas suas atividades diárias: <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">https://deslandes1.github.io/jarvis_global_technology_website/</a>. Após responder todas as <strong>50 perguntas</strong>, toque no botão <strong>Baixar Folha do Questionário</strong> para baixar seu arquivo respondido e enviá-lo como anexo por e-mail para <strong>Gesner Deslandes (Software Developper)</strong> em <a href="mailto:deslandes78@gmail.com">deslandes78@gmail.com</a> (ou via WhatsApp no <strong>(509)-47385663</strong>) para desbloquear seu <strong>primeiro certificado de $20</strong> e a admissão automática na <strong>Aula 2 ("Linguagem de Programação")</strong>.`,
+        btnOpenSite: "Abrir Site Jarvis Global Technology",
+        btnJumpQ: "Ir para o Questionário de 50 Perguntas",
+        btnJumpUnlock: "Baixar e Desbloquear Certificado",
+        step1Title: "Passo 1: Responder Todas as 50 Perguntas com Uso Diário do Site",
+        step1P1: `Use o <strong>Jarvis Global Technology</strong> todos os dias — explorando o estúdio multilíngue mãos-livres, o assistente aberto de IA agêntica e os serviços de software sob medida — antes de escrever cada resposta.`,
+        step1P2: `Escreva pelo menos 1–2 linhas para cada pergunta, da Pergunta 1 à Pergunta 50. Seu progresso é salvo automaticamente no navegador.`,
+        step2Title: "Passo 2: Baixar Folha Respondida e Contatar o Instrutor",
+        step2P1: `Depois de responder todas as <strong>50 perguntas</strong>, toque no botão <strong>Baixar Folha do Questionário</strong> para salvar o arquivo com suas respostas.`,
+        step2P2: `Para desbloquear seu <strong>primeiro certificado de $20</strong> e a admissão automática na <strong>Aula 2 ("Linguagem de Programação")</strong>, envie sua folha baixada em anexo por e-mail para <strong>deslandes78@gmail.com</strong> ou fale com <strong>Gesner Deslandes</strong> no WhatsApp <strong>(509)-47385663</strong>.`,
+        btnDownloadTop: "Baixar Questionário Respondido (.TXT)",
+        btnContactCard: "Contato do Instrutor",
+        profileTitle: "Perfil do Aluno (Incluído na Folha de Questionário Baixada)",
+        labelName: "Nome Completo",
+        placeholderName: "Digite seu nome completo",
+        labelEmail: "Seu Endereço de E-mail",
+        placeholderEmail: "voce@exemplo.com",
+        labelWhatsapp: "Seu Número de WhatsApp / Telefone",
+        placeholderWhatsapp: "Ex.: +509 ...",
+        answeredCounter: (a, t) => `Respondidas: ${a} / ${t} Perguntas`,
+        completionReadout: (a, t) => a >= t
+          ? `Todas as ${t}/${t} perguntas respondidas — Pronto para baixar e enviar por e-mail!`
+          : `Faltam: ${t - a} pergunta${t - a === 1 ? "" : "s"} antes do download completo`,
+        qSectionTitle: "Questionário Aula 1 — 50 Perguntas Práticas",
+        qSectionSub: `Formato: <strong>Pergunta #</strong> seguida de <strong>Resposta #:</strong> (responda todas as 50 perguntas e toque em Baixar para enviar o arquivo por e-mail).`,
+        btnExport: "Baixar Questionário Respondido (.TXT)",
+        btnReset: "Limpar Todas as Respostas",
+        questionPrefix: "Pergunta",
+        answerPrefix: "Resposta",
+        answerPlaceholder: (n) => `Escreva a Resposta ${n} (pelo menos 1–2 linhas com base no uso diário do Jarvis Global Technology)...`,
+        linesMeta: (l, c) => `Linhas / Tamanho: ${l} linha${l === 1 ? "" : "s"} · ${c} caracteres`,
+        showTip: "Mostrar Dica",
+        tipPrefix:tipPrefix: "Dica",
+        noPasteNote: "Apenas digitação — Copiar e colar estão desativados em todas as caixas de resposta.",
+        pasteBlockedMsg: "Copiar e colar estão desativados nesta caixa de resposta. Digite sua resposta diretamente.",
+        bulkPasteBlockedMsg: "Colar blocos de texto não é permitido. Digite sua resposta diretamente.", "Dica",
+        subTag: "Procedimento Oficial para Desbloquear o Certificado — 50 Perguntas",
+        subHeading: "Baixe Sua Folha de Questionário Respondida e Contate Gesner Deslandes",
+        subDesc: `Após terminar de responder todas as <strong>50 perguntas</strong>, toque no botão de download abaixo para baixar sua folha do questionário e envie-a como arquivo anexado por e-mail para desbloquear seu <strong>primeiro certificado de $20</strong> e a admissão na <strong>Aula 2: Linguagem de Programação</strong>.`,
+        subSteps: [
+          `Responda todas as <strong>50 perguntas</strong> (pelo menos 1–2 linhas por resposta com base no uso diário do <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">Jarvis Global Technology</a>).`,
+          `Toque em <strong>Baixar Folha do Questionário Respondida (.TXT)</strong> abaixo para salvar o arquivo no seu celular ou computador.`,
+          `Anexe o arquivo baixado em um e-mail para <strong>deslandes78@gmail.com</strong> (ou envie mensagem no WhatsApp <strong>(509)-47385663</strong>) para que <strong>Gesner Deslandes</strong> avalie suas respostas e desbloqueie seu <strong>primeiro certificado de $20</strong>.`
+        ],
+        instCardTitle: "Contato do Instrutor para Verificação e Envio",
+        ciNameLbl: "Instrutor e Cargo",
+        ciWaLbl: "Contato (WhatsApp)",
+        ciEmailLbl: "E-mail (Envie o Arquivo Anexado Aqui)",
+        btnDownloadBottom: "Baixar Folha do Questionário Respondida (.TXT)",
+        btnMailto: "Abrir E-mail para deslandes78@gmail.com",
+        btnWhatsapp: "Contatar no WhatsApp: (509)-47385663",
+        c2Pill: "Aula 2: Linguagem de Programação",
+        c2Badge: "Desbloqueada Após Verificação do Certificado",
+        c2Heading: "Aula 2: Linguagem de Programação — Trilha de Admissão Automática",
+        c2Msg: `Assim que <strong>Gesner Deslandes</strong> receber seu arquivo completo de 50 perguntas por e-mail e desbloquear seu <strong>primeiro certificado de $20</strong>, você recebe admissão automática na <strong>Aula 2: Linguagem de Programação</strong>.`,
+        c2Syllabus: [
+          `<strong>Módulo 2.1 — Variáveis, Tipos de Dados e Entrada/Saída:</strong> Traduzir tarefas diárias em variáveis, textos, números e booleanos.`,
+          `<strong>Módulo 2.2 — Controle de Fluxo e Lógica:</strong> Usar condicionais (<code>if / else</code>) e laços para automatizar verificações.`,
+          `<strong>Módulo 2.3 — Funções e Design Modular:</strong> Dividir recursos de software em funções reutilizáveis.`,
+          `<strong>Módulo 2.4 — Conceitos Web e Integração de API:</strong> Conectar lógica de programação a interfaces web e ferramentas de IA.`
+        ],
+        statusReady: `Status: <strong>50 / 50 Perguntas Concluídas!</strong> Toque em <strong>Baixar Questionário Respondido (.TXT)</strong> e envie o arquivo anexado para <strong>deslandes78@gmail.com</strong> (ou WhatsApp <strong>(509)-47385663</strong>) para desbloquear seu <strong>certificado de $20</strong>.`,
+        statusLocked: (ans, total) => `Status: <strong>${ans} / ${total} Perguntas Respondidas</strong> — Conclua todas as ${total} perguntas, baixe sua folha e envie por e-mail para <strong>deslandes78@gmail.com</strong> para desbloquear seu <strong>certificado de $20</strong>.`,
+        incompleteDownloadWarn: (ans, total) => `Você respondeu ${ans} de ${total} perguntas até agora. Seu arquivo atual será baixado — lembre-se de responder todas as ${total} perguntas antes de enviá-lo em anexo para deslandes78@gmail.com para desbloquear seu certificado de $20.`,
+        downloadSuccessMsg: `Sua folha de questionário foi baixada! Próximo passo: abra seu e-mail, anexe o arquivo baixado e envie para deslandes78@gmail.com (ou contate Gesner Deslandes no WhatsApp (509)-47385663) para desbloquear seu primeiro certificado de $20.`,
+        confirmReset: "Tem certeza de que deseja limpar todas as 50 respostas e reiniciar seu progresso?"
+      },
+      es: {
+        htmlLang: "es",
+        pageTitle: "Jarvis Global Technology — Curso en Línea Clase 1 y Cuestionario de 50 Preguntas",
+        roleBadge: "Software Developper",
+        contactLabel: "Contacto",
+        emailLabel: "Correo electrónico",
+        platformLink: "Sitio web Jarvis Global Technology",
+        langLabel: "Idioma:",
+        pillClass1: "Clase 1: Curso Jarvis Global Technology",
+        pillCert: "Primer Certificado de $20 — Desbloqueado tras Verificación del Instructor",
+        pillClass2: "Admisión Auto a Clase 2: Lenguaje de Programación",
+        heroTitle: "Jarvis Global Technology — Curso Interactivo de 50 Preguntas",
+        heroDesc: `Bienvenido a la primera clase de programación y dominio de <strong>Jarvis Global Technology</strong>. Para responder las <strong>50 preguntas</strong> con precisión, abre y usa el sitio en tus actividades diarias: <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">https://deslandes1.github.io/jarvis_global_technology_website/</a>. Después de responder las <strong>50 preguntas</strong>, toca el botón <strong>Descargar Hoja del Cuestionario</strong> para descargar tu archivo respondido y enviarlo como archivo adjunto por correo electrónico a <strong>Gesner Deslandes (Software Developper)</strong> a <a href="mailto:deslandes78@gmail.com">deslandes78@gmail.com</a> (o por WhatsApp al <strong>(509)-47385663</strong>) para desbloquear tu <strong>primer certificado de $20</strong> y la admisión automática a la <strong>Clase 2 ("Lenguaje de Programación")</strong>.`,
+        btnOpenSite: "Abrir Sitio Jarvis Global Technology",
+        btnJumpQ: "Ir al Cuestionario de 50 Preguntas",
+        btnJumpUnlock: "Descargar y Desbloquear Certificado",
+        step1Title: "Paso 1: Responder las 50 Preguntas mediante Uso Diario del Sitio",
+        step1P1: `Usa <strong>Jarvis Global Technology</strong> cada día — explorando su estudio multilingüe manos libres, su asistente abierto de IA agéntica y sus servicios de software a medida — antes de escribir cada respuesta.`,
+        step1P2: `Escribe al menos 1–2 líneas para cada pregunta, desde la Pregunta 1 hasta la Pregunta 50. Tu progreso se guarda automáticamente en el navegador.`,
+        step2Title: "Paso 2: Descargar Hoja Respondida y Contactar al Instructor",
+        step2P1: `Una vez que termines de responder las <strong>50 preguntas</strong>, toca el botón <strong>Descargar Hoja del Cuestionario</strong> para guardar tu archivo con las respuestas.`,
+        step2P2: `Para desbloquear tu <strong>primer certificado de $20</strong> y la admisión automática a la <strong>Clase 2 ("Lenguaje de Programación")</strong>, envía tu hoja descargada como archivo adjunto por correo electrónico a <strong>deslandes78@gmail.com</strong> o contacta a <strong>Gesner Deslandes</strong> por WhatsApp al <strong>(509)-47385663</strong>.`,
+        btnDownloadTop: "Descargar Cuestionario Respondido (.TXT)",
+        btnContactCard: "Datos de Contacto del Instructor",
+        profileTitle: "Perfil del Estudiante (Incluido en tu Hoja de Cuestionario Descargada)",
+        labelName: "Nombre Completo",
+        placeholderName: "Escribe tu nombre completo",
+        labelEmail: "Tu Correo Electrónico",
+        placeholderEmail: "tu@ejemplo.com",
+        labelWhatsapp: "Tu Número de WhatsApp / Teléfono",
+        placeholderWhatsapp: "Ej.: +509 ...",
+        answeredCounter: (a, t) => `Respondidas: ${a} / ${t} Preguntas`,
+        completionReadout: (a, t) => a >= t
+          ? `¡Todas las ${t}/${t} preguntas respondidas — Listo para descargar y enviar por correo!`
+          : `Pendientes: ${t - a} pregunta${t - a === 1 ? "" : "s"} antes de la descarga completa`,
+        qSectionTitle: "Cuestionario Clase 1 — 50 Preguntas Prácticas",
+        qSectionSub: `Formato: <strong>Pregunta #</strong> seguida de <strong>Respuesta #:</strong> (responde las 50 preguntas y toca Descargar para enviar tu archivo por correo).`,
+        btnExport: "Descargar Cuestionario Respondido (.TXT)",
+        btnReset: "Borrar Todas las Respuestas",
+        questionPrefix: "Pregunta",
+        answerPrefix: "Respuesta",
+        answerPlaceholder: (n) => `Escribe la Respuesta ${n} (al menos 1–2 líneas según tu uso diario de Jarvis Global Technology)...`,
+        linesMeta: (l, c) => `Líneas / Longitud: ${l} línea${l === 1 ? "" : "s"} · ${c} caracteres`,
+        showTip: "Mostrar Consejo",
+        tipPrefix:tipPrefix: "Consejo",
+        noPasteNote: "Solo escritura — Copiar y pegar están deshabilitados en cada cuadro de respuesta.",
+        pasteBlockedMsg: "Copiar y pegar están deshabilitados en este cuadro de respuesta. Escribe tu respuesta directamente.",
+        bulkPasteBlockedMsg: "No se permite pegar bloques de texto. Escribe tu respuesta directamente.", "Consejo",
+        subTag: "Procedimiento Oficial para Desbloquear el Certificado — 50 Preguntas",
+        subHeading: "Descarga tu Hoja de Cuestionario Respondida y Contacta a Gesner Deslandes",
+        subDesc: `Después de terminar tus respuestas a las <strong>50 preguntas</strong>, toca el botón de descarga abajo para descargar tu hoja de cuestionario y envíala como archivo adjunto por correo electrónico para desbloquear tu <strong>primer certificado de $20</strong> y la admisión a la <strong>Clase 2: Lenguaje de Programación</strong>.`,
+        subSteps: [
+          `Responde las <strong>50 preguntas</strong> (al menos 1–2 líneas por respuesta según tu uso diario de <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">Jarvis Global Technology</a>).`,
+          `Toca <strong>Descargar Hoja del Cuestionario Respondida (.TXT)</strong> abajo para guardar el archivo en tu teléfono o computadora.`,
+          `Adjunta el archivo descargado en un correo electrónico a <strong>deslandes78@gmail.com</strong> (o escribe por WhatsApp al <strong>(509)-47385663</strong>) para que <strong>Gesner Deslandes</strong> revise tus respuestas y desbloquee tu <strong>primer certificado de $20</strong>.`
+        ],
+        instCardTitle: "Contacto del Instructor para Verificación y Envío",
+        ciNameLbl: "Instructor y Cargo",
+        ciWaLbl: "Contacto (WhatsApp)",
+        ciEmailLbl: "Correo (Envía el Archivo Adjunto Aquí)",
+        btnDownloadBottom: "Descargar Hoja del Cuestionario Respondida (.TXT)",
+        btnMailto: "Abrir Correo a deslandes78@gmail.com",
+        btnWhatsapp: "Contactar por WhatsApp: (509)-47385663",
+        c2Pill: "Clase 2: Lenguaje de Programación",
+        c2Badge: "Desbloqueada Tras Verificar el Certificado",
+        c2Heading: "Clase 2: Lenguaje de Programación — Ruta de Admisión Automática",
+        c2Msg: `Una vez que <strong>Gesner Deslandes</strong> reciba tu archivo completo de 50 preguntas por correo y desbloquee tu <strong>primer certificado de $20</strong>, recibes admisión automática a la <strong>Clase 2: Lenguaje de Programación</strong>.`,
+        c2Syllabus: [
+          `<strong>Módulo 2.1 — Variables, Tipos de Datos y Entrada/Salida:</strong> Traducir tareas diarias en variables, cadenas, números y booleanos.`,
+          `<strong>Módulo 2.2 — Control de Flujo y Lógica:</strong> Usar condicionales (<code>if / else</code>) y bucles para automatizar verificaciones.`,
+          `<strong>Módulo 2.3 — Funciones y Diseño Modular:</strong> Dividir funciones de software en bloques reutilizables.`,
+          `<strong>Módulo 2.4 — Conceptos Web e Integración de API:</strong> Conectar la lógica de programación con interfaces web y herramientas de IA.`
+        ],
+        statusReady: `Estado: <strong>¡50 / 50 Preguntas Completadas!</strong> Toca <strong>Descargar Cuestionario Respondido (.TXT)</strong> y envía el archivo adjunto a <strong>deslandes78@gmail.com</strong> (o WhatsApp <strong>(509)-47385663</strong>) para desbloquear tu <strong>certificado de $20</strong>.`,
+        statusLocked: (ans, total) => `Estado: <strong>${ans} / ${total} Preguntas Respondidas</strong> — Completa las ${total} preguntas, descarga tu hoja y envíala por correo a <strong>deslandes78@gmail.com</strong> para desbloquear tu <strong>certificado de $20</strong>.`,
+        incompleteDownloadWarn: (ans, total) => `Has respondido ${ans} de ${total} preguntas hasta ahora. Tu archivo actual se descargará — recuerda completar las ${total} preguntas antes de enviarlo adjunto a deslandes78@gmail.com para desbloquear tu certificado de $20.`,
+        downloadSuccessMsg: `¡Tu hoja de cuestionario se ha descargado! Siguiente paso: abre tu correo, adjunta el archivo descargado y envíalo a deslandes78@gmail.com (o contacta a Gesner Deslandes por WhatsApp al (509)-47385663) para desbloquear tu primer certificado de $20.`,
+        confirmReset: "¿Seguro que deseas borrar las 50 respuestas y reiniciar tu progreso?"
+      },
+      zh: {
+        htmlLang: "zh-CN",
+        pageTitle: "Jarvis Global Technology — 第一课在线课程与50题问卷",
+        roleBadge: "Software Developper",
+        contactLabel: "联系方式",
+        emailLabel: "电子邮箱",
+        platformLink: "Jarvis Global Technology 网站",
+        langLabel: "语言：",
+        pillClass1: "第一课：Jarvis Global Technology 课程",
+        pillCert: "$20 首张证书 — 联系讲师审核后解锁",
+        pillClass2: "自动升入第二课：编程语言",
+        heroTitle: "Jarvis Global Technology — 50题互动课程",
+        heroDesc: `欢迎来到 <strong>Jarvis Global Technology</strong> 首门编程与平台实践课程。要准确回答全部 <strong>50 道题</strong>，请在日常活动中打开并使用该网站：<a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">https://deslandes1.github.io/jarvis_global_technology_website/</a>。完成全部 <strong>50 道题</strong>后，点击<strong>下载问卷答案表</strong>按钮下载已作答文件，并将其作为邮件附件发送给 <strong>Gesner Deslandes (Software Developper)</strong>（邮箱：<a href="mailto:deslandes78@gmail.com">deslandes78@gmail.com</a>，或通过 WhatsApp 联系：<strong>(509)-47385663</strong>），即可解锁你的 <strong>$20 首张证书</strong>并自动升入<strong>第二课（“编程语言”）</strong>。`,
+        btnOpenSite: "打开 Jarvis Global Technology 网站",
+        btnJumpQ: "跳转到 50 题问卷",
+        btnJumpUnlock: "下载并解锁证书",
+        step1Title: "第一步：通过日常使用网站回答全部 50 题",
+        step1P1: `每天使用 <strong>Jarvis Global Technology</strong>——体验免提多语言工作室、开放式智能体 AI 助手与定制软件服务——然后再撰写每道题的答案。`,
+        step1P2: `从 Question 1 到 Question 50，每道题至少写 1–2 行。你的答题进度会自动保存在浏览器中。`,
+        step2Title: "第二步：下载已答问卷表并联系讲师",
+        step2P1: `完成全部 <strong>50 道题</strong>后，点击<strong>下载问卷答案表</strong>按钮保存你的完整作答文件。`,
+        step2P2: `要解锁你的 <strong>$20 首张证书</strong>并自动升入<strong>第二课（“编程语言”）</strong>，请将下载的问卷答案表作为附件通过电子邮件发送至 <strong>deslandes78@gmail.com</strong>，或通过 WhatsApp 联系 <strong>Gesner Deslandes</strong>（<strong>(509)-47385663</strong>）。`,
+        btnDownloadTop: "下载已答问卷表 (.TXT)",
+        btnContactCard: "讲师联系方式",
+        profileTitle: "学员资料（将包含在下载的问卷答案表中）",
+        labelName: "姓名",
+        placeholderName: "输入你的姓名",
+        labelEmail: "你的电子邮箱",
+        placeholderEmail: "you@example.com",
+        labelWhatsapp: "你的 WhatsApp / 电话号码",
+        placeholderWhatsapp: "例如：+509 ...",
+        answeredCounter: (a, t) => `已答：${a} / ${t} 题`,
+        completionReadout: (a, t) => a >= t
+          ? `全部 ${t}/${t} 题已作答 — 可以立即下载并通过邮件发送！`
+          : `还剩：${t - a} 题待完成`,
+        qSectionTitle: "第一课问卷 — 50 道实践题",
+        qSectionSub: `格式：<strong>Question #</strong> 后接 <strong>Answer #:</strong>（回答全部 50 题后，点击下载按钮保存文件并通过邮件发送）。`,
+        btnExport: "下载已答问卷表 (.TXT)",
+        btnReset: "清空所有答案",
+        questionPrefix: "Question",
+        answerPrefix: "Answer",
+        answerPlaceholder: (n) => `填写 Answer ${n}（结合日常使用 Jarvis Global Technology 的体验，至少 1–2 行）...`,
+        linesMeta: (l, c) => `行数 / 字数：${l} 行 · ${c} 字符`,
+        showTip: "显示学习提示",
+        tipPrefix:tipPrefix: "提示",
+        noPasteNote: "仅限手动输入 — 每个答题框均已禁用复制和粘贴。",
+        pasteBlockedMsg: "此答题框已禁用复制和粘贴，请直接手动输入你的答案。",
+        bulkPasteBlockedMsg: "不允许粘贴大段文本，请直接手动输入你的答案。", "提示",
+        subTag: "官方证书解锁流程 — 50 题",
+        subHeading: "下载已答问卷表并联系 Gesner Deslandes",
+        subDesc: `完成全部 <strong>50 道题</strong>的作答后，点击下方下载按钮保存问卷答案表，然后将其作为电子邮件附件发送，即可解锁你的 <strong>$20 首张证书</strong>以及<strong>第二课：编程语言</strong>入学资格。`,
+        subSteps: [
+          `完成全部 <strong>50 道题</strong>（结合日常使用 <a href="https://deslandes1.github.io/jarvis_global_technology_website/" target="_blank" rel="noopener noreferrer">Jarvis Global Technology</a> 的体验，每题至少 1–2 行）。`,
+          `点击下方<strong>下载已答问卷表 (.TXT)</strong> 按钮，将作答文件保存到手机或电脑。`,
+          `将下载的文件作为附件发送邮件至 <strong>deslandes78@gmail.com</strong>（或通过 WhatsApp 联系 <strong>(509)-47385663</strong>），由 <strong>Gesner Deslandes</strong> 审核后为你解锁 <strong>$20 首张证书</strong>。`
+        ],
+        instCardTitle: "讲师审核与提交联系方式",
+        ciNameLbl: "讲师与职务",
+        ciWaLbl: "联系方式 (WhatsApp)",
+        ciEmailLbl: "电子邮箱（请将附件发送至此邮箱）",
+        btnDownloadBottom: "下载已答问卷表 (.TXT)",
+        btnMailto: "发送邮件至 deslandes78@gmail.com",
+        btnWhatsapp: "WhatsApp 联系：(509)-47385663",
+        c2Pill: "第二课：编程语言",
+        c2Badge: "证书审核通过后解锁",
+        c2Heading: "第二课：编程语言 — 自动升学通道",
+        c2Msg: `当 <strong>Gesner Deslandes</strong> 通过邮件收到你完成的 50 题问卷文件并为你解锁 <strong>$20 首张证书</strong>后，你将自动获得<strong>第二课：编程语言</strong>的入学资格。`,
+        c2Syllabus: [
+          `<strong>Module 2.1 — 变量、数据类型与输入/输出：</strong>将日常任务转化为变量、字符串、数字与布尔值。`,
+          `<strong>Module 2.2 — 流程控制与逻辑：</strong>使用条件分支（<code>if / else</code>）和循环自动处理检查任务。`,
+          `<strong>Module 2.3 — 函数与模块化设计：</strong>将软件功能拆分为可复用的函数。`,
+          `<strong>Module 2.4 — Web 与 API 集成概念：</strong>将编程逻辑连接至网页界面与 AI 工具。`
+        ],
+        statusReady: `状态：<strong>已完成 50 / 50 题！</strong> 点击<strong>下载已答问卷表 (.TXT)</strong> 并将附件发送至 <strong>deslandes78@gmail.com</strong>（或 WhatsApp <strong>(509)-47385663</strong>）以解锁你的 <strong>$20 首张证书</strong>。`,
+        statusLocked: (ans, total) => `状态：<strong>已答 ${ans} / ${total} 题</strong> — 完成全部 ${total} 题后，下载问卷表并发送邮件至 <strong>deslandes78@gmail.com</strong> 解锁你的 <strong>$20 证书</strong>。`,
+        incompleteDownloadWarn: (ans, total) => `你目前已作答 ${ans} / ${total} 题。现在将下载当前问卷表——请记得完成全部 ${total} 题后再作为附件发送至 deslandes78@gmail.com 以解锁 $20 证书。`,
+        downloadSuccessMsg: `你的问卷答案表已下载！下一步：打开邮箱，附上刚刚下载的文件并发送至 deslandes78@gmail.com（或通过 WhatsApp (509)-47385663 联系 Gesner Deslandes）以解锁你的 $20 首张证书。`,
+        confirmReset: "确定要清空全部 50 道题的答案并重置进度吗？"
+      }
+    };
+
+    const QUESTIONS_I18N = [
+      {
+        en: { topic: "Platform Navigation", prompt: "When you first open the Jarvis Global Technology website, what is the main purpose of the page and how does the layout guide a first-time visitor?", hint: "Describe the hero section, main navigation, and immediate focus of the site during your daily visit." },
+        fr: { topic: "Navigation sur la plateforme", prompt: "Lorsque vous ouvrez le site Jarvis Global Technology, quel est l'objectif principal de la page et comment la mise en page guide-t-elle un nouveau visiteur ?", hint: "Décrivez la section principale, la navigation et l'essentiel du site lors de votre visite quotidienne." },
+        pt: { topic: "Navegação na Plataforma", prompt: "Ao abrir o site Jarvis Global Technology pela primeira vez, qual é o objetivo principal da página e como o layout guia o visitante?", hint: "Descreva a seção principal, a navegação e o foco do site no seu uso diário." },
+        es: { topic: "Navegación en la Plataforma", prompt: "Al abrir por primera vez el sitio Jarvis Global Technology, ¿cuál es el propósito principal de la página y cómo guía el diseño al visitante?", hint: "Describe la sección principal, la navegación y el enfoque del sitio en tu uso diario." },
+        zh: { topic: "平台导航", prompt: "首次打开 Jarvis Global Technology 网站时，页面的主要目的是什么？布局如何引导新访客？", hint: "描述你在日常访问中看到的核心区块、导航与主要焦点。" }
+      },
+      {
+        en: { topic: "Daily Workflow", prompt: "How did you integrate the Jarvis Global Technology website into one of your daily study, work, or personal tasks today?", hint: "Mention a specific activity you performed on the site and what changed compared to doing it manually." },
+        fr: { topic: "Flux de travail quotidien", prompt: "Comment avez-vous intégré le site Jarvis Global Technology dans l'une de vos tâches quotidiennes d'étude, de travail ou personnelles aujourd'hui ?", hint: "Mentionnez une activité précise effectuée sur le site et ce qui change par rapport à une méthode manuelle." },
+        pt: { topic: "Fluxo Diário", prompt: "Como você integrou o site Jarvis Global Technology em uma tarefa diária de estudo, trabalho ou uso pessoal hoje?", hint: "Cite uma atividade feita no site e o que mudou em relação ao método manual." },
+        es: { topic: "Flujo Diario", prompt: "¿Cómo integraste el sitio Jarvis Global Technology en una tarea diaria de estudio, trabajo o uso personal hoy?", hint: "Menciona una actividad realizada en el sitio y qué cambió frente a hacerlo manualmente." },
+        zh: { topic: "日常工作流", prompt: "今天你如何将 Jarvis Global Technology 网站融入日常学习、工作或个人任务中？", hint: "说明你在网站上完成的具体活动，以及与手动方式相比有何不同。" }
+      },
+      {
+        en: { topic: "Hands-Free Multilingual Studio", prompt: "What does the hands-free multilingual studio capability enable users to do when communicating or practicing across languages?", hint: "Explain voice-driven interaction without typing and how switching or speaking languages helps learners." },
+        fr: { topic: "Studio multilingue mains libres", prompt: "Que permet la fonction de studio multilingue mains libres pour communiquer ou s'exercer dans plusieurs langues ?", hint: "Expliquez l'interaction vocale sans clavier et comment parler ou changer de langue aide l'apprenant." },
+        pt: { topic: "Estúdio Multilíngue Mãos-Livres", prompt: "O que o estúdio multilíngue mãos-livres permite fazer ao se comunicar ou praticar vários idiomas?", hint: "Explique a interação por voz sem digitar e como alternar ou falar idiomas ajuda." },
+        es: { topic: "Estudio Multilingüe Manos Libres", prompt: "¿Qué permite hacer el estudio multilingüe manos libres al comunicarse o practicar en varios idiomas?", hint: "Explica la interacción por voz sin teclear y cómo practicar idiomas ayuda al aprendizaje." },
+        zh: { topic: "免提多语言工作室", prompt: "免提多语言工作室功能让用户在跨语言交流或练习时可以实现什么？", hint: "说明无需打字的语音交互，以及多语言练习对学习的帮助。" }
+      },
+      {
+        en: { topic: "Multilingual Daily Use", prompt: "How can a student or developer use multilingual voice features during daily reading, translation, or speaking practice?", hint: "Give a concrete 1–2 line example of practicing pronunciation, comprehension, or notes." },
+        fr: { topic: "Usage multilingue quotidien", prompt: "Comment un étudiant ou développeur peut-il utiliser les fonctions vocales multilingues pour lire, traduire ou pratiquer l'oral au quotidien ?", hint: "Donnez un exemple concret de 1–2 lignes sur la prononciation, la compréhension ou la prise de notes." },
+        pt: { topic: "Uso Multilíngue Diário", prompt: "Como um estudante ou desenvolvedor pode usar recursos de voz multilíngues na leitura, tradução ou fala diária?", hint: "Dê um exemplo prático de 1–2 linhas sobre pronúncia, compreensão ou anotações." },
+        es: { topic: "Uso Multilingüe Diario", prompt: "¿Cómo puede un estudiante o desarrollador usar funciones de voz multilingües al leer, traducir o practicar expresión oral a diario?", hint: "Da un ejemplo concreto de 1–2 líneas sobre pronunciación, comprensión o notas." },
+        zh: { topic: "多语言日常应用", prompt: "学生或开发者如何在日常阅读、翻译或口语练习中使用多语言语音功能？", hint: "给出 1–2 行的具体例子，如发音练习、听力理解或做笔记。" }
+      },
+      {
+        en: { topic: "Open Agentic AI Assistant", prompt: "What distinguishes an open agentic AI assistant from a simple static web page or one-line search box?", hint: "Focus on multi-step assistance, task guidance, and interactive problem-solving." },
+        fr: { topic: "Assistant IA agentique ouvert", prompt: "Qu'est-ce qui distingue un assistant IA agentique ouvert d'une simple page statique ou d'une barre de recherche ?", hint: "Insistez sur l'aide en plusieurs étapes, l'accompagnement des tâches et la résolution interactive." },
+        pt: { topic: "Assistente de IA Agêntica Aberto", prompt: "O que diferencia um assistente de IA agêntica aberto de uma página estática ou caixa de busca simples?", hint: "Destaque assistência em várias etapas, orientação de tarefas e resolução interativa." },
+        es: { topic: "Asistente de IA Agéntica Abierto", prompt: "¿Qué diferencia a un asistente de IA agéntica abierto de una página estática o un cuadro de búsqueda simple?", hint: "Enfócate en la ayuda en varios pasos, guía de tareas y resolución interactiva." },
+        zh: { topic: "开放式智能体 AI 助手", prompt: "开放式智能体 AI 助手与普通静态网页或单行搜索框有何不同？", hint: "重点说明多步骤协助、任务引导与交互式问题解决。" }
+      },
+      {
+        en: { topic: "Agentic Task Support", prompt: "Describe a daily task where the Jarvis Open Agentic AI Assistant can help you plan, organize, or troubleshoot step by step.", hint: "Provide a realistic example from coding, studying, or digital organization." },
+        fr: { topic: "Soutien aux tâches agentiques", prompt: "Décrivez une tâche quotidienne où l'assistant IA agentique Jarvis peut vous aider à planifier, organiser ou dépanner étape par étape.", hint: "Donnez un exemple réaliste lié au code, aux études ou à l'organisation numérique." },
+        pt: { topic: "Apoio Agêntico a Tarefas", prompt: "Descreva uma tarefa diária em que o assistente de IA agêntica Jarvis ajuda a planejar, organizar ou resolver problemas passo a passo.", hint: "Dê um exemplo real de programação, estudo ou organização digital." },
+        es: { topic: "Apoyo Agéntico en Tareas", prompt: "Describe una tarea diaria donde el asistente de IA agéntica Jarvis te ayude a planificar, organizar o resolver problemas paso a paso.", hint: "Da un ejemplo práctico de programación, estudio u organización digital." },
+        zh: { topic: "智能体任务协助", prompt: "描述一项日常任务，说明 Jarvis 开放式智能体 AI 助手如何帮你分步规划、整理或排查问题。", hint: "举一个编程、学习或数字整理的真实例子。" }
+      },
+      {
+        en: { topic: "Tailored Software Services", prompt: "What kinds of tailored software services are offered through Jarvis Global Technology for individuals, teams, or organizations?", hint: "Refer to custom web tools, automation, AI workflows, or bespoke software builds." },
+        fr: { topic: "Services logiciels sur mesure", prompt: "Quels types de services logiciels sur mesure sont proposés via Jarvis Global Technology pour les particuliers, équipes ou organisations ?", hint: "Évoquez les outils web personnalisés, l'automatisation, les flux IA ou les développements dédiés." },
+        pt: { topic: "Serviços de Software Sob Medida", prompt: "Que tipos de serviços de software sob medida são oferecidos pelo Jarvis Global Technology para indivíduos, equipes ou organizações?", hint: "Cite ferramentas web personalizadas, automação, fluxos de IA ou projetos sob medida." },
+        es: { topic: "Servicios de Software a Medida", prompt: "¿Qué tipos de servicios de software a medida ofrece Jarvis Global Technology para personas, equipos u organizaciones?", hint: "Menciona herramientas web personalizadas, automatización, flujos de IA o desarrollos a medida." },
+        zh: { topic: "定制软件服务", prompt: "Jarvis Global Technology 为个人、团队或机构提供哪些类型的定制软件服务？", hint: "提及定制 Web 工具、自动化、AI 工作流或专属软件开发。" }
+      },
+      {
+        en: { topic: "Service Buy Button", prompt: "Where is the service purchase / buy workflow located in the user journey, and what should a visitor verify before clicking to order?", hint: "Mention checking requirements, scope, pricing/details, and contact information." },
+        fr: { topic: "Bouton d'achat de services", prompt: "Où se situe le parcours d'achat de services et que doit vérifier un visiteur avant de cliquer pour commander ?", hint: "Mentionnez la vérification des besoins, du périmètre, des détails et des coordonnées." },
+        pt: { topic: "Botão de Compra de Serviços", prompt: "Onde fica o fluxo de compra de serviços na jornada do usuário e o que verificar antes de clicar para pedir?", hint: "Mencione conferir requisitos, escopo, detalhes e informações de contato." },
+        es: { topic: "Botón de Compra de Servicios", prompt: "¿Dónde se ubica el flujo de compra de servicios y qué debe verificar un visitante antes de hacer clic para ordenar?", hint: "Menciona revisar requisitos, alcance, detalles y datos de contacto." },
+        zh: { topic: "服务购买按钮", prompt: "服务购买流程位于访问路径的什么位置？访客点击下单前应核对哪些信息？", hint: "说明核对需求、范围、详情与联系方式。" }
+      },
+      {
+        en: { topic: "User Experience & Clarity", prompt: "How clear are the headings, buttons, and callouts on the Jarvis Global Technology website when you use them on desktop or mobile?", hint: "Note readability, button labels, and how easily you find what you need." },
+        fr: { topic: "Expérience utilisateur et clarté", prompt: "Dans quelle mesure les titres, boutons et appels à l'action du site Jarvis Global Technology sont-ils clairs sur ordinateur et mobile ?", hint: "Notez la lisibilité, les libellés des boutons et la facilité à trouver ce qu'il faut." },
+        pt: { topic: "Experiência do Usuário e Clareza", prompt: "Quão claros são os títulos, botões e chamadas do site Jarvis Global Technology no computador e no celular?", hint: "Comente legibilidade, rótulos de botões e facilidade de encontrar recursos." },
+        es: { topic: "Experiencia de Usuario y Claridad", prompt: "¿Qué tan claros son los encabezados, botones y llamados a la acción en Jarvis Global Technology en computadora y móvil?", hint: "Comenta legibilidad, etiquetas de botones y facilidad para ubicar opciones." },
+        zh: { topic: "用户体验与清晰度", prompt: "在电脑端或手机端使用 Jarvis Global Technology 网站时，标题、按钮与提示信息是否清晰？", hint: "说明可读性、按钮文案以及查找功能的便捷程度。" }
+      },
+      {
+        en: { topic: "Responsiveness & Devices", prompt: "What did you observe when opening the Jarvis Global Technology link across different screen sizes or browser windows?", hint: "Comment on spacing, text wrapping, scrolling, and usability on smaller vs. larger screens." },
+        fr: { topic: "Réactivité et appareils", prompt: "Qu'avez-vous observé en ouvrant le lien Jarvis Global Technology selon la taille d'écran ou la fenêtre du navigateur ?", hint: "Commentez l'espacement, le retour à la ligne, le défilement et l'ergonomie selon l'écran." },
+        pt: { topic: "Responsividade e Dispositivos", prompt: "O que você observou ao abrir o link do Jarvis Global Technology em diferentes tamanhos de tela ou janelas?", hint: "Comente espaçamento, quebra de linha, rolagem e uso em telas menores e maiores." },
+        es: { topic: "Adaptabilidad y Dispositivos", prompt: "¿Qué observaste al abrir el enlace de Jarvis Global Technology en distintos tamaños de pantalla o ventanas?", hint: "Comenta espaciado, ajuste de texto, desplazamiento y uso en pantallas pequeñas y grandes." },
+        zh: { topic: "响应式与多设备表现", prompt: "在不同屏幕尺寸或浏览器窗口中打开 Jarvis Global Technology 链接时，你观察到了什么？", hint: "说明间距、文本换行、滚动以及大小屏操作体验。" }
+      }
+    ];
+
+    const EXTRA_TEMPLATES = [
+      {
+        en: { topic: "Hands-Free Operation", prompt: "Why is hands-free operation helpful in real-world workspaces, study sessions, or coding practice?", hint: "Think about multitasking, accessibility, and keeping hands free for notes or keyboards." },
+        fr: { topic: "Usage mains libres", prompt: "Pourquoi l'usage mains libres est-il utile dans un espace de travail, une session d'étude ou la pratique du code ?", hint: "Pensez au multitâche, à l'accessibilité et à garder les mains libres pour écrire ou coder." },
+        pt: { topic: "Operação Mãos-Livres", prompt: "Por que o uso mãos-livres ajuda no trabalho, nos estudos ou na prática de programação?", hint: "Pense em multitarefa, acessibilidade e manter as mãos livres para anotações ou teclado." },
+        es: { topic: "Uso Manos Libres", prompt: "¿Por qué el uso manos libres ayuda en el trabajo, el estudio o la práctica de programación?", hint: "Piensa en multitarea, accesibilidad y mantener las manos libres para notas o teclado." },
+        zh: { topic: "免提操作价值", prompt: "在真实工作场景、学习时段或编程练习中，免提操作为什么有帮助？", hint: "思考多任务处理、无障碍体验以及解放双手记笔记或敲代码。" }
+      },
+      {
+        en: { topic: "Language Accessibility", prompt: "How does multilingual support help learners who are building confidence in a second or third language?", hint: "Explain comprehension, clarity, and steady progress in familiar concepts." },
+        fr: { topic: "Accessibilité linguistique", prompt: "Comment le soutien multilingue aide-t-il les apprenants qui gagnent en assurance dans une deuxième ou troisième langue ?", hint: "Expliquez la compréhension, la clarté et les progrès réguliers sur des notions familières." },
+        pt: { topic: "Acessibilidade de Idiomas", prompt: "Como o suporte multilíngue ajuda alunos que ganham confiança em um segundo ou terceiro idioma?", hint: "Explique compreensão, clareza e avanço gradual em conceitos familiares." },
+        es: { topic: "Accesibilidad de Idiomas", prompt: "¿Cómo ayuda el soporte multilingüe a quienes ganan confianza en un segundo o tercer idioma?", hint: "Explica comprensión, claridad y avance constante en conceptos conocidos." },
+        zh: { topic: "语言可及性", prompt: "多语言支持如何帮助正在建立第二或第三语言信心的学习者？", hint: "说明在熟悉语境下的理解度、清晰度与稳步提升。" }
+      },
+      {
+        en: { topic: "Clear AI Instructions", prompt: "When using an AI assistant on the platform, why does giving clear context and a specific goal improve the response?", hint: "Compare a vague request with a structured request that specifies inputs and desired output." },
+        fr: { topic: "Instructions IA claires", prompt: "Avec un assistant IA sur la plateforme, pourquoi donner du contexte et un objectif précis améliore-t-il la réponse ?", hint: "Comparez une demande vague à une demande structurée précisant les entrées et le résultat attendu." },
+        pt: { topic: "Instruções Claras na IA", prompt: "Ao usar um assistente de IA na plataforma, por que dar contexto claro e objetivo melhora a resposta?", hint: "Compare um pedido vago com um pedido estruturado que informa entradas e resultado esperado." },
+        es: { topic: "Instrucciones Claras en IA", prompt: "Al usar un asistente de IA en la plataforma, ¿por qué dar contexto claro y meta específica mejora la respuesta?", hint: "Compara una petición vaga con una estructurada que indique entradas y salida esperada." },
+        zh: { topic: "清晰的 AI 指令", prompt: "在平台上使用 AI 助手时，提供清晰背景与明确目标为什么能提升回答质量？", hint: "对比模糊提问与写明输入及期望输出的结构化提问。" }
+      },
+      {
+        en: { topic: "Verifying AI Outputs", prompt: "Why should users always review and verify AI-generated responses before applying them to real work or code?", hint: "Highlight accuracy checks, edge cases, safety, and personal responsibility." },
+        fr: { topic: "Vérification des réponses IA", prompt: "Pourquoi faut-il toujours vérifier les réponses générées par l'IA avant de les appliquer à un projet réel ou du code ?", hint: "Soulignez le contrôle d'exactitude, les cas limites, la sécurité et la responsabilité humaine." },
+        pt: { topic: "Verificação de Respostas de IA", prompt: "Por que sempre revisar e verificar respostas geradas por IA antes de aplicar no trabalho ou código?", hint: "Destaque checagem de precisão, casos extremos, segurança e responsabilidade humana." },
+        es: { topic: "Verificación de Respuestas de IA", prompt: "¿Por qué siempre conviene revisar y verificar respuestas de IA antes de aplicarlas al trabajo o código?", hint: "Destaca comprobar exactitud, casos límite, seguridad y criterio humano." },
+        zh: { topic: "核验 AI 输出", prompt: "在将 AI 生成的内容用于实际工作或代码前，为什么必须审阅并核验？", hint: "强调准确性核查、边界情况、安全性与个人责任。" }
+      },
+      {
+        en: { topic: "Tools vs. Custom Services", prompt: "How can a visitor decide between using built-in platform tools and purchasing tailored software services?", hint: "Contrast standard capabilities with custom workflows built for specific needs." },
+        fr: { topic: "Outils intégrés vs services sur mesure", prompt: "Comment un visiteur peut-il choisir entre les outils intégrés et l'achat de services logiciels sur mesure ?", hint: "Comparez les fonctions standards aux besoins spécifiques d'un projet ou d'une activité." },
+        pt: { topic: "Ferramentas vs Serviços Sob Medida", prompt: "Como escolher entre usar ferramentas integradas da plataforma e comprar serviços de software sob medida?", hint: "Compare recursos padrão com fluxos personalizados para necessidades específicas." },
+        es: { topic: "Herramientas vs Servicios a Medida", prompt: "¿Cómo elegir entre usar herramientas integradas y comprar servicios de software a medida?", hint: "Compara funciones generales con soluciones adaptadas a un proyecto específico." },
+        zh: { topic: "内置工具与定制服务", prompt: "访客应如何权衡使用平台内置工具与购买定制软件服务？", hint: "对比标准功能与针对特定业务或项目的定制需求。" }
+      }
+    ];
+
+    for (let idx = 10; idx < 50; idx++) {
+      const tpl = EXTRA_TEMPLATES[idx % EXTRA_TEMPLATES.length];
+      const round = Math.floor(idx / EXTRA_TEMPLATES.length) + 1;
+      const entry = {};
+      ["en", "fr", "pt", "es", "zh"].forEach((lang) => {
+        const base = tpl[lang];
+        entry[lang] = {
+          topic: `${base.topic} #${round}`,
+          prompt: `${base.prompt} (${idx + 1}/50)`,
+          hint: base.hint
+        };
+      });
+      QUESTIONS_I18N.push(entry);
+    }
+
+    const STORAGE_KEY = "jarvis_global_tech_course_i18n_v2";
+
+    const langSelect = document.getElementById("language-select");
+    const container = document.getElementById("questions-container");
+    const nameInput = document.getElementById("student-name");
+    const emailInput = document.getElementById("student-email");
+    const whatsappInput = document.getElementById("student-whatsapp");
+    const answeredCounter = document.getElementById("answered-counter");
+    const completionReadout = document.getElementById("completion-readout");
+    const progressFill = document.getElementById("progress-bar-fill");
+    const statusBanner = document.getElementById("course-status-banner");
+    const submissionBox = document.getElementById("unlock-certificate-panel");
+
+    let state = loadState();
+
+    function defaultState() {
+      return {
+        language: "en",
+        studentName: "",
+        studentEmail: "",
+        studentWhatsapp: "",
+        answers: Array(QUESTIONS_I18N.length).fill("")
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        const parsed = JSON.parse(raw);
+        const base = defaultState();
+        return {
+          ...base,
+          ...parsed,
+          language: UI_TEXT[parsed.language] ? parsed.language : "en",
+          answers: Array.isArray(parsed.answers) && parsed.answers.length === QUESTIONS_I18N.length
+            ? parsed.answers
+            : base.answers
+        };
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function t() {
+      return UI_TEXT[state.language] || UI_TEXT.en;
+    }
+
+    function applyLanguageUI() {
+      const tr = t();
+      document.documentElement.lang = tr.htmlLang;
+      document.getElementById("page-title").textContent = tr.pageTitle;
+      document.getElementById("t-role-badge").textContent = tr.roleBadge;
+      document.getElementById("t-contact-label").textContent = tr.contactLabel;
+      document.getElementById("t-email-label").textContent = tr.emailLabel;
+      document.getElementById("t-platform-link").textContent = tr.platformLink;
+      document.getElementById("t-lang-label").textContent = tr.langLabel;
+      langSelect.value = state.language;
+
+      document.getElementById("t-pill-class1").textContent = tr.pillClass1;
+      document.getElementById("t-pill-cert").textContent = tr.pillCert;
+      document.getElementById("t-pill-class2").textContent = tr.pillClass2;
+      document.getElementById("t-hero-title").textContent = tr.heroTitle;
+      document.getElementById("t-hero-desc").innerHTML = tr.heroDesc;
+      document.getElementById("t-btn-open-site").textContent = tr.btnOpenSite;
+      document.getElementById("t-btn-jump-q").textContent = tr.btnJumpQ;
+      document.getElementById("t-btn-jump-unlock").textContent = tr.btnJumpUnlock;
+
+      document.getElementById("t-step1-title").textContent = tr.step1Title;
+      document.getElementById("t-step1-p1").innerHTML = tr.step1P1;
+      document.getElementById("t-step1-p2").textContent = tr.step1P2;
+      document.getElementById("t-step2-title").textContent = tr.step2Title;
+      document.getElementById("t-step2-p1").innerHTML = tr.step2P1;
+      document.getElementById("t-step2-p2").innerHTML = tr.step2P2;
+      document.getElementById("btn-download-top").textContent = tr.btnDownloadTop;
+      document.getElementById("t-btn-contact-card").textContent = tr.btnContactCard;
+
+      document.getElementById("t-profile-title").textContent = tr.profileTitle;
+      document.getElementById("t-label-name").textContent = tr.labelName;
+      nameInput.placeholder = tr.placeholderName;
+      document.getElementById("t-label-email").textContent = tr.labelEmail;
+      emailInput.placeholder = tr.placeholderEmail;
+      document.getElementById("t-label-whatsapp").textContent = tr.labelWhatsapp;
+      whatsappInput.placeholder = tr.placeholderWhatsapp;
+
+      document.getElementById("t-q-section-title").textContent = tr.qSectionTitle;
+      document.getElementById("t-q-section-sub").innerHTML = tr.qSectionSub;
+      document.getElementById("btn-export-answers").textContent = tr.btnExport;
+      document.getElementById("btn-reset-answers").textContent = tr.btnReset;
+
+      document.getElementById("t-sub-tag").textContent = tr.subTag;
+      document.getElementById("t-sub-heading").textContent = tr.subHeading;
+      document.getElementById("t-sub-desc").innerHTML = tr.subDesc;
+      document.getElementById("t-sub-steps").innerHTML = tr.subSteps.map((s) => `<li>${s}</li>`).join("");
+      document.getElementById("t-inst-card-title").textContent = tr.instCardTitle;
+      document.getElementById("t-ci-name-lbl").textContent = tr.ciNameLbl;
+      document.getElementById("t-ci-wa-lbl").textContent = tr.ciWaLbl;
+      document.getElementById("t-ci-email-lbl").textContent = tr.ciEmailLbl;
+      document.getElementById("btn-download-bottom").textContent = tr.btnDownloadBottom;
+      document.getElementById("btn-mailto-instructor").textContent = tr.btnMailto;
+      document.getElementById("btn-whatsapp-instructor").textContent = tr.btnWhatsapp;
+
+      document.getElementById("t-c2-pill").textContent = tr.c2Pill;
+      document.getElementById("t-c2-badge").textContent = tr.c2Badge;
+      document.getElementById("t-c2-heading").textContent = tr.c2Heading;
+      document.getElementById("t-c2-msg").innerHTML = tr.c2Msg;
+      document.getElementById("class2-syllabus").innerHTML = tr.c2Syllabus.map((li) => `<li>${li}</li>`).join("");
+
+      renderQuestions();
+      updateProgress();
+    }
+
+    function renderQuestions() {
+      const tr = t();
+      const lang = state.language;
+      container.innerHTML = "";
+
+      QUESTIONS_I18N.forEach((itemSet, idx) => {
+        const qNum = idx + 1;
+        const item = itemSet[lang] || itemSet.en;
+        const card = document.createElement("article");
+        card.className = "question-card";
+        card.innerHTML = `
+          <div class="question-top">
+            <span class="q-title">${escapeHtml(tr.questionPrefix)} ${qNum}</span>
+            <span class="q-topic">${escapeHtml(item.topic)}</span>
+          </div>
+          <p class="q-prompt">${escapeHtml(item.prompt)}</p>
+          <label class="answer-label" for="answer-${qNum}">${escapeHtml(tr.answerPrefix)} ${qNum}:</label>
+          <textarea
+            id="answer-${qNum}"
+            class="answer-input"
+            autocomplete="off"
+            autocorrect="on"
+            spellcheck="true"
+            placeholder="${escapeHtml(tr.answerPlaceholder(qNum))}"
+          >${escapeHtml(state.answers[idx] || "")}</textarea>
+          <div class="no-paste-notice">🔒 ${escapeHtml(tr.noPasteNote)}</div>
+          <div id="paste-alert-${qNum}" class="paste-alert-flash"></div>
+          <div id="hint-${qNum}" class="hint-text">${escapeHtml(tr.tipPrefix)}: ${escapeHtml(item.hint)}</div>
+          <div class="q-meta-row">
+            <span id="lines-${qNum}"></span>
+            <button type="button" class="btn btn-secondary" style="padding: 4px 10px; font-size: 0.78rem;" onclick="toggleHint(${qNum})">
+              ${escapeHtml(tr.showTip)}
+            </button>
+          </div>
+        `;
+        container.appendChild(card);
+
+        const textarea = card.querySelector(`#answer-${qNum}`);
+        let prevVal = textarea.value;
+
+        function showPasteBlocked(msgText) {
+          const alertEl = document.getElementById(`paste-alert-${qNum}`);
+          if (!alertEl) return;
+          alertEl.textContent = msgText;
+          alertEl.classList.add("visible");
+          clearTimeout(alertEl._hideTimer);
+          alertEl._hideTimer = setTimeout(() => {
+            alertEl.classList.remove("visible");
+          }, 3200);
+        }
+
+        textarea.addEventListener("paste", (e) => {
+          e.preventDefault();
+          showPasteBlocked(t().pasteBlockedMsg);
+        });
+
+        textarea.addEventListener("copy", (e) => {
+          e.preventDefault();
+        });
+
+        textarea.addEventListener("cut", (e) => {
+          e.preventDefault();
+        });
+
+        textarea.addEventListener("drop", (e) => {
+          e.preventDefault();
+          showPasteBlocked(t().pasteBlockedMsg);
+        });
+
+        textarea.addEventListener("beforeinput", (e) => {
+          if (
+            e.inputType === "insertFromPaste" ||
+            e.inputType === "insertFromDrop" ||
+            e.inputType === "insertReplacementText"
+          ) {
+            e.preventDefault();
+            showPasteBlocked(t().pasteBlockedMsg);
+          }
+        });
+
+        textarea.addEventListener("input", (e) => {
+          const currentVal = textarea.value;
+          const lengthDelta = currentVal.length - prevVal.length;
+          const isBulkInsertion = !e.inputType && lengthDelta > 2;
+          if (isBulkInsertion) {
+            textarea.value = prevVal;
+            showPasteBlocked(t().bulkPasteBlockedMsg);
+            return;
+          }
+          prevVal = currentVal;
+          state.answers[idx] = currentVal;
+          updateLineMeta(qNum, currentVal);
+          updateProgress();
+          saveState();
+        });
+        updateLineMeta(qNum, textarea.value);
+      });
+    }
+
+    function toggleHint(qNum) {
+      const hintEl = document.getElementById(`hint-${qNum}`);
+      if (hintEl) hintEl.classList.toggle("visible");
+    }
+
+    function updateLineMeta(qNum, val) {
+      const tr = t();
+      const metaEl = document.getElementById(`lines-${qNum}`);
+      if (!metaEl) return;
+      const trimmed = (val || "").trim();
+      const lineCount = trimmed ? trimmed.split(/\r?\n/).length : 0;
+      const charCount = trimmed.length;
+      metaEl.textContent = tr.linesMeta(lineCount, charCount);
+    }
+
+    function getAnsweredCount() {
+      let count = 0;
+      state.answers.forEach((rawAns) => {
+        if ((rawAns || "").trim().length > 0) count += 1;
+      });
+      return count;
+    }
+
+    function updateProgress() {
+      const tr = t();
+      const total = QUESTIONS_I18N.length;
+      const answered = getAnsweredCount();
+
+      answeredCounter.textContent = tr.answeredCounter(answered, total);
+      completionReadout.textContent = tr.completionReadout(answered, total);
+      progressFill.style.width = `${Math.min(100, Math.round((answered / total) * 100))}%`;
+
+      if (answered >= total) {
+        statusBanner.className = "status-banner ready";
+        statusBanner.innerHTML = tr.statusReady;
+        submissionBox.classList.add("completed");
+      } else {
+        statusBanner.className = "status-banner locked";
+        statusBanner.innerHTML = tr.statusLocked(answered, total);
+        submissionBox.classList.remove("completed");
+      }
+    }
+
+    function downloadQuestionnaireSheet() {
+      const tr = t();
+      const lang = state.language;
+      const total = QUESTIONS_I18N.length;
+      const answered = getAnsweredCount();
+
+      if (answered < total) {
+        alert(tr.incompleteDownloadWarn(answered, total));
+      }
+
+      const studentName = nameInput.value.trim() || "Not provided";
+      const studentEmail = emailInput.value.trim() || "Not provided";
+      const studentWhatsapp = whatsappInput.value.trim() || "Not provided";
+
+      const lines = [
+        "====================================================================",
+        "JARVIS GLOBAL TECHNOLOGY — CLASS 1 QUESTIONNAIRE SHEET (50 QUESTIONS)",
+        "====================================================================",
+        "Instructor: Gesner Deslandes — Software Developper",
+        "Contact info: (509)-47385663 (WhatsApp)",
+        "Email (Send this attached file here): deslandes78@gmail.com",
+        "Platform URL: https://deslandes1.github.io/jarvis_global_technology_website/",
+        `Selected Course Language: ${lang.toUpperCase()}`,
+        `Completion Status: ${answered} / ${total} Questions Answered`,
+        `Download Date: ${new Date().toLocaleString()}`,
+        "--------------------------------------------------------------------",
+        `Student Full Name: ${studentName}`,
+        `Student Email: ${studentEmail}`,
+        `Student WhatsApp / Phone: ${studentWhatsapp}`,
+        "--------------------------------------------------------------------",
+        "NOTE: Attach this downloaded file by email to deslandes78@gmail.com",
+        "or contact Gesner Deslandes on WhatsApp at (509)-47385663 to unlock",
+        "your $20 First Certificate and Class 2: Programming Language admission.",
+        "====================================================================",
+        ""
+      ];
+
+      QUESTIONS_I18N.forEach((itemSet, i) => {
+        const qNum = i + 1;
+        const q = itemSet[lang] || itemSet.en;
+        const ans = (state.answers[i] || "").trim() || "(No answer written yet)";
+        lines.push(`${tr.questionPrefix} ${qNum} [${q.topic}]: ${q.prompt}`);
+        lines.push(`${tr.answerPrefix} ${qNum}: ${ans}`);
+        lines.push("");
+      });
+
+      const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      const safeName = studentName !== "Not provided"
+        ? "_" + studentName.replace(/[^a-zA-Z0-9_-]+/g, "_")
+        : "";
+      a.download = `Jarvis_Global_Technology_50_Questions${safeName}_${lang}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      if (answered >= total) {
+        alert(tr.downloadSuccessMsg);
+      }
+    }
+
+    function resetAnswers() {
+      if (!confirm(t().confirmReset)) return;
+      const currentLang = state.language;
+      state = defaultState();
+      state.language = currentLang;
+      saveState();
+      nameInput.value = "";
+      emailInput.value = "";
+      whatsappInput.value = "";
+      applyLanguageUI();
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    nameInput.value = state.studentName || "";
+    emailInput.value = state.studentEmail || "";
+    whatsappInput.value = state.studentWhatsapp || "";
+
+    langSelect.addEventListener("change", () => {
+      state.language = langSelect.value;
+      saveState();
+      applyLanguageUI();
+    });
+
+    [nameInput, emailInput, whatsappInput].forEach((input) => {
+      input.addEventListener("input", () => {
+        state.studentName = nameInput.value;
+        state.studentEmail = emailInput.value;
+        state.studentWhatsapp = whatsappInput.value;
+        saveState();
+      });
+    });
+
+    document.getElementById("btn-download-top").addEventListener("click", downloadQuestionnaireSheet);
+    document.getElementById("btn-export-answers").addEventListener("click", downloadQuestionnaireSheet);
+    document.getElementById("btn-download-bottom").addEventListener("click", downloadQuestionnaireSheet);
+    document.getElementById("btn-reset-answers").addEventListener("click", resetAnswers);
+
+    applyLanguageUI();
+  </script>
+</body>
+</html>
